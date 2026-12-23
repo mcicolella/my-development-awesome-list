@@ -287,5 +287,4 @@
 * [Verify iban - credit card - email - Italian Social Security Number](https://checkit.metadonors.it/)
 * [Wkhtmltopdf - Html to PDF](https://github.com/wkhtmltopdf/wkhtmltopdf)
 * [YAML formatter](https://jsonformatter.org/yaml-formatter)
-
-
+- [Cubic to Feet Calculator — Room Cubic Feet Calculator | CubicCalc](https://cubictofeetcalculator.cc/room-cubic-feet-calculator/) - Free room cubic feet calculator. Calculate room volume from length, width, and ceiling height for storage, HVAC, ventilation, air purifier, 
