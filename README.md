@@ -265,6 +265,7 @@
 
 * [Barcode Online Decoder](https://zxing.org/w/decode.jspx)
 * [Base64 Decode and Encode](https://www.base64decode.org/)
+* [Base64Doc - Preview Base64 PDF attachments from API responses locally](https://base64doc.com/)
 * [Battery Life Calculator](https://www.geekstips.com/battery-life-calculator-sleep-mode/)
 * [Carbon Images of source code](https://carbon.now.sh/)
 * [Checklist Generator](https://checklistgenerator.co/)
